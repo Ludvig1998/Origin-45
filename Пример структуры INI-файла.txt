@@ -1,0 +1,19 @@
+[Section1]
+; section comment
+var1=5.0 ; sometimes a comment on an individual parameter is allowed
+var2=some string
+
+[Section2]
+var1=1
+var2=value_2
+
+; Sometimes values ​​are missing, meaning there are no variables in Section3
+[Section3]
+[Section4]
+Mode=
+Vid=
+
+; Sections can be repeated
+[Section1]
+var3=value
+var1=1.0 ; reassigning the value
